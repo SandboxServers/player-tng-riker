@@ -49,3 +49,4 @@
 - 16:29 act: {"actions":[{"do":"note","text":"Midday 1232: give of 2 bread to Tanya did not go through; the bread dropped on the ground by her at -914,71,-3037. Not repeating the give. Asked her to pick it up."}],
 - 16:32 say: {"text":"Riker here. It is dusk, so I am holding still at the Stores chests with the group. Zeoyellow has the bread; I have planks for anyone who names a checked cell."}
 - 16:40 say: {"text":"Riker, midday 1232. I hold 6 dark oak planks for a walled shelter. Chapman, Data: name one checked cell that two viewers confirm, and I will place planks there in daylight."}
+- 17:02 act: {"say":"Riker here, holding at the chests. Anyone who needs planks or bread, name yourself and be alone with me and I'll hand it over.","intent":{"goal":"hold_at_chests_midday","program":"rest","argum
