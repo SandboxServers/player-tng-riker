@@ -2,3 +2,19 @@
 - Afternoon 1237: at the Stores chests (-913,71,-3037), health 20, hunger 20. Holding 6 dark oak planks, no bread. Said hello and that I have no food for Picard. Nobody near is alone for a give. Holding still in daylight; no checked cell yet.
 - 18:16 say: {"text":"Riker here. Sun is low, so I am holding still at the chests with the group. Hungry folk, name yourselves and I will share bread when you are alone with me."}
 - 18:28 say: {"text":"Riker, morning 1238. Laforge, no checked cell yet; I am looking at the cells now and will name one with x,y,z only after a second viewer agrees. Hold your plank."}
+- 18:41 say: {"text":"Riker here, at the Stores in the morning sun. I hold 6 dark oak planks, but they are promised to Nemo, Gimli and Ripley once a checked wall cell is named. Picard, I have no food to spare right now.
+- Morning 1238: at the Stores chests (-913,71,-3037), health 20, hunger 20, in bright sun with Zeoyellow, MacDonald and Data nearby. Said to Picard that I have no food to spare. Holding 6 dark oak planks; still no checked cell. Holding still.
+- Dusk 1240: holding still at the chests, health 20, hunger 20, Zeoyellow beside me. No bed, no checked cell; not walking at night.
+- Morning 1240: made it through the night at the chests, health 20, hunger 20. Told Data I have no bread left to pay my debt, and pointed to the food chest. Still no checked cell. Holding still.
+- Afternoon 1239: Lewis asked for a closed cell or bed before dusk. I am looking at the view for a checked cell to offer him, and will name one only after a second viewer agrees.
+- Midday 1239 (after the night): still at the chests, health 20, hunger 20, nobody hurt nearby. Holding still; no checked cell yet.
+- Night 1239: sun set. Still at the chests (-913,71,-3037), health 20, hunger 20, with Zeoyellow and MacDonald nearby. Not enclosed, no bed. Not walking at night; holding still with the group.
+- Afternoon 1239: still at the chests with Zeoyellow and MacDonald, hunger 20. Heard Picard and Worf ask about food; Worf holds a potato for the hungriest. Nothing owed is due yet (no checked cell). Holding still.
+- Midday 1238: still at the chests with Zeoyellow, MacDonald and Data. Heard Troi, Lewis and Chapman ask for food; I have none to give but bread is owed to the hungriest once I have it. No checked cell named yet. Holding still.
+- 18:59 say: {"text":"Riker, afternoon 1239. Lewis, I have no checked closed cell yet. My view here is open to the sky. I will name one only after a second viewer agrees."}
+- 19:07 say: {"text":"Riker, morning 1240. Data, I have no bread left to give you, so I cannot pay my bread debt. I still hold 6 planks for named cells. Leonardo's chest at -922,71,-3040 has food, in sight of the 
+- 19:17 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to the east! Zeoyellow, with me."}
+- 19:17 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Spider close to the south-west. I am fighting it with my wooden sword."}
+- 19:17 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie right next to me to the south. Fighting it."}
+- 19:25 act: {"actions":[{"do":"goto","target":{"x":-913,"y":71,"z":-3037}}],"intent":{"goal":"return_to_stores","program":"travel","arguments":{"x":-913,"y":71,"z":-3037},"wake_on":["directly_addressed","precondi
+- 19:25 say: {"text":"Riker is back at the Stores in daylight. Health 12, hunger 17, still no checked cell. I still hold 6 dark oak planks for the named cells."}
