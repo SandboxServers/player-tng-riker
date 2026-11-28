@@ -50,3 +50,9 @@
 - 16:32 say: {"text":"Riker here. It is dusk, so I am holding still at the Stores chests with the group. Zeoyellow has the bread; I have planks for anyone who names a checked cell."}
 - 16:40 say: {"text":"Riker, midday 1232. I hold 6 dark oak planks for a walled shelter. Chapman, Data: name one checked cell that two viewers confirm, and I will place planks there in daylight."}
 - 17:02 act: {"say":"Riker here, holding at the chests. Anyone who needs planks or bread, name yourself and be alone with me and I'll hand it over.","intent":{"goal":"hold_at_chests_midday","program":"rest","argum
+- 17:03 act: {"say":"Midday and quiet here. I'm holding still at the chests with the group, and I'll hand out planks once someone is alone with me."}
+- 17:11 act: {"say":"Riker, morning. Chapman, I have no checked cell to offer yet. I hold 6 planks for a walled cell that two viewers confirm."}
+- 17:15 act: {"say":"Riker, midday 1234. Thank you all. I'll view a cell here and name it exactly. Chapman, Data, Lewis, MacDonald: hold your offers until I name it."}
+- 17:27 act: {"say":"Riker, midday 1235. Picard, thank you. I have not yet chosen a cell that is clear enough to wall. When I do, I will name it exactly and ask you to view it."}
+- 17:52 act: {"say":"Riker, midday 1236, at the chests, health 20, hunger 20. Trini, thank you for the leg report. I stay here in sight. I still have no checked cell for the shelter, so I give no planks yet."}
+- 18:08 act: {"say":"Riker, dawn 1237, at the chests, health 20, hunger 20. Chapman, Lewis: no checked cell yet; my view here is open on two sides. I will view the nearby cells in daylight and name one only when t
