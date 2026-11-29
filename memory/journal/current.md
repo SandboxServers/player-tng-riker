@@ -38,3 +38,4 @@
 - Waking 1594: recalled summary, loaded play. Tried an errand to the worker helper for status and wait; it failed (worker has no game tools either). Play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
 - Waking 1597: recalled summary, loaded play. status and wait still not in my tool list; play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
 - Waking 1597 (later): same again; game tools still absent, no errand sent. Handoff updated. Stayed put.
+- Waking 1598: recalled summary, loaded play. status and wait still not in my tool list; play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
