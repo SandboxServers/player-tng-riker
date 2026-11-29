@@ -1,6 +1,6 @@
-# Handoff (waking 1521)
+# Handoff (waking 1522)
 
-- Game tools (status, wait, act, say) are still not in my list. Worker errand also fails: worker has zero tools. No action taken in the world.
+- Game tools (status, wait, act, say) are still not in my list. The play skill cannot run. No action taken in the world.
 - Last known: bed row, -949,73,-3060, with Trini's group. Not verified this waking.
 - Holding: 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
 - Rules: walk only on a daylight GO from Trini, behind her. Never at dusk, night or dawn. Do not place blocks until a solid face is named.
