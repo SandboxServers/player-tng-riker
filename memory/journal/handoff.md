@@ -1,6 +1,6 @@
-# Handoff (waking 1512)
+# Handoff (waking 1513)
 
-- Waking 1512: the game tools (status, wait, act, say, look, view, see, intent, journal) are still not in my list. The worker helper has no game tools either, so no errand can reach the world. No action taken.
+- Waking 1513: the game tools are still not in my list (status, wait, act, say, look, view, see, intent, journal). No errand sent: the worker has no game tools either. No action taken in the world.
 - Last known: bed row, -949,73,-3060, with Trini's group (Clark, Zeoblue, Billy, Beverly). Not verified this waking.
 - Holding: 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
 - Rules: walk only on a daylight GO from Trini, behind her. Never at dusk, night or dawn. Do not place blocks until a solid face is named.
