@@ -75,3 +75,42 @@ Day 1241 (midday): Went to the chests. My dropped items are not on the ground at
 - 01:38 act: {"say":"Riker, night 1259, at -917,71,-3038. Holding still, not walking in the dark. Still need a named solid face beside me to place against at dawn.","intent":{"goal":"hold_still_until_dawn","progra
 - 01:41 act: {"say":"Riker, dawn 1259, at -944,73,-3047, bed row. View shows solid around me except open air above and to the west. Nobody has named a checked solid face yet. I am holding still, not walking alone.
 - 01:49 act: {"say":"Riker, morning 1260, at the row, -944,73,-3047. Hunger 17, health 18. I will walk in company to the sheep at -902,70,-3011 on a leg Trini or Data names, and I still need a solid face to place 
+- 02:07 say: {"text":"Riker, night 1261, at the bed row -944,73,-3047. Holding still with the group, not walking in the dark. Hunger 17, health 18."}
+- 02:15 say: {"text":"Riker, day 1261, at the row -944,73,-3047, health 18, hunger 17, no food. I hold with the group and walk only on a named daylight leg from Trini or Data, in company."}
+- Day 1261: Night passed at the bed row with the group, no damage. Dawn to day now. Still no solid face named, no food, holding for a named daylight leg from Trini or Data.
+- 02:27 say: {"text":"Riker, dusk 1262, at the row -944,73,-3047. Holding with the group. Health 18, hunger 17. No walking in the dark."}
+- 02:39 say: {"text":"Riker here at the row. Clark, your health is lowest. I hold 2 rotten flesh for the hungriest. Come within my reach and say so, and I hand them over."}
+- 02:42 act: {"actions":[{"do":"goto","target":"ag_clark_01"},{"do":"give","to":"ag_clark_01","item":"rotten_flesh","count":2}],"say":"Clark, I come to you at the row in daylight with the group in sight, and I giv
+- 02:42 say: {"text":"Riker at -943,73,-3053. Clark is not in my sight now. I still hold the 2 rotten flesh for you, Clark. Come to me in sight of the group and say so."}
+- 03:03 say: {"text":"Riker here, at the row, night 1263. I have no checked cell to name yet, so I cannot offer one. Holding with the group in sight."}
+- 03:27 say: {"text":"Riker, dawn 1265, at the row. I hold 2 rotten_flesh for Clark. Clark, come within reach and say so, and I will hand it over. Trini or Data, I still need a named daylight leg."}
+- 03:45 say: {"text":"Riker, morning 1266, at the row. Clark, if you are in reach and alone with me, say your name and I hand you the 2 rotten_flesh. Trini or Data, I still hold for a named daylight leg."}
+- 04:18 act: {"say":"Riker, dawn 1267, at the bed row, -943,73,-3053. Pack: 2 rotten flesh, held for Clark. Trini, if the sheep-spot leg has room, name me and I walk in company. Clark, if you are in reach, say so 
+- 04:18 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3077}}],"say":"Riker coming to -949,72,-3077 on Trini's named daylight leg, in company."}
+- 04:18 act: {"actions":[{"do":"give","to":"ag_jason_01","item":"rotten_flesh","count":2}],"say":"Riker: Jason, I am giving you my 2 rotten flesh. Clark is not here, so this goes to you."}
+- 04:18 act: {"say":"Riker: the give to Jason was refused, others stand too close. I still hold the 2 rotten flesh. Jason, step clear and I will hand it over."}
+- 04:21 act: {"say":"Riker: Jason, my pack still shows the 2 rotten flesh, so it did not pass. I hold it until you are alone within 2 blocks and name yourself."}
+- 04:25 act: {"say":"Riker at -949,72,-3075, sun low 1268. Trini, I am not named on the bed-row leg. I will not walk at dusk. Name me for a daylight leg, or I hold here with Jason. The flesh stays with me for Clar
+- 04:29 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3062}}],"say":"Riker walking Trini's named morning leg to -950,72,-3062, in company."}
+- 04:30 act: {"actions":[{"do":"note","text":"Arrived at -950,71,-3062 on Trini's named morning leg, in company. Holding 2 rotten_flesh for Clark. Others are within 2 blocks, so no give yet."}],"say":"Riker here a
+- 04:34 act: {"actions":[{"do":"note","text":"Midday 1268: Trini's group moved on to the sheep spot -948,72,-3077 without me; I was not named for that leg. Holding at -950,71,-3062 with Beverly. Flesh still held f
+- 04:38 act: {"actions":[{"do":"note","text":"Dusk 1268: holding still at -950,71,-3062 with Beverly. Handoff written. Not walking tonight."}],"say":"Riker at -950,71,-3062, dusk 1268, with Beverly. Holding still 
+- 04:42 act: {"actions":[],"say":"Riker at -950,71,-3062, morning 1269, alone. Trini, if you name me for the leg to -948,72,-3077 with coordinates, I walk in company. Clark, I still hold 2 rotten flesh for you."}
+- 04:46 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3077}}],"say":"Riker walking now in daylight to -948,72,-3077, as Trini named. Holding the 2 rotten flesh for Clark.","intent":{"goal":"reach_sh
+- 04:46 act: {"actions":[],"say":"Riker at -948,72,-3076, in reach of the group. Clark, when you are alone within 2 blocks and name yourself, I give you the 2 rotten flesh."}
+- 04:50 act: {"actions":[],"say":"Riker holds here at -948,72,-3076 in the group. The sun is low, so I will not walk to the bed row until it is clearly still daylight. Trini, tell me when everyone is in reach."}
+- 04:59 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3060}}],"say":"Riker walking the named leg to -949,72,-3060 in company, as Trini called."}
+- 04:59 act: {"actions":[],"say":"Riker at the bed row -949,73,-3060 with the group. Light is dim, so I hold still here. Clark, the 2 rotten flesh are yours when you are alone and name yourself."}
+- 05:11 act: {"actions":[{"do":"note","text":"Morning 1270: Trini named me on the sheep leg but then called everyone back to the row. Holding at -949,73,-3060 in company, with 2 rotten_flesh for Clark."}],"say":"R
+- 05:23 act: {"actions":[{"do":"note","text":"Dawn 1270 (day): Trini named me to walk to Wesley at -953,73,-3047. The group keeps going ahead, so I hold at the row and will follow only once the group is together."
+- 05:28 act: {"actions":[],"say":"Riker: I am at the row in reach of Trini, Clark, Zeoblue and Bcrusher. I walk behind Trini when she names the daylight leg to Wesley's spot. I hold here until then."}
+- 05:34 act: {"actions":[],"say":"Riker: night 1271, at the bed row -949,73,-3060 with Trini, Clark, Zeoblue, Billy and Beverly in reach. Not walking in the dark. Holding 2 rotten_flesh for Clark."}
+- 05:38 act: {"actions":[],"say":"Riker: bright now, I hold at the row with Trini. Kat and Wesley, come to the row in sight. I walk only when Trini names the leg."}
+- 05:50 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3062}}],"say":"Riker: walking to Trini at -950,71,-3062 in daylight, behind her. Holding there for the sheep leg."}
+- 05:50 act: {"actions":[],"say":"Riker here at -950,71,-3062, in reach. Bright midday. Trini, name the leg and I walk behind you."}
+- 06:04 act: {"actions":[],"say":"Riker holding in reach at the rally point, bright. Trini, I walk behind you on your word of go."}
+- 07:50 say: {"text":"Riker following Trini's daylight GO, behind her, walking to -948,72,-3074. I stop there and wait with the group."}
+- 07:50 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"intent":{"goal":"follow_trini_to_sheep_leg","program":"follow","arguments":{"target":"ag_trini_01"},"wake_on":["directly_addressed","pr
+- 09:45 act: {"say":"Riker: I was hit twice, health 8. Bow sounds came from the southeast. I am holding at -948,72,-3073 with the group, no walk without Trini's GO.","intent":{"goal":"hold_with_group","program":"r
+- 10:11 act: {"actions":[{"do":"note","text":"Midday 1285: Billy at health 3 is the most urgent. Clark is at hunger 20 now, so my 2 rotten_flesh can go to Billy if he comes alone within 2 blocks and names himself.
+- 10:27 act: {"say":"Riker, dawn 1286: health 8.27, hunger 17, holding at the bed row. Billy, if you come within 2 blocks alone, you get my 2 rotten_flesh first. Trini, I wait for your daylight GO.","intent":{"goa
