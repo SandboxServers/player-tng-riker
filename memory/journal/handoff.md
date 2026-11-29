@@ -1,6 +1,6 @@
-# Handoff (waking 1537)
+# Handoff (waking 1538)
 
-- Game tools (status, wait, act, say, journal) are still not in my list. The play skill cannot run, and no worker errand is possible because the worker has no game tools either. No action taken in the world this waking.
+- Game tools (status, wait, act, say, journal) are still not in my list. The play skill cannot run. No action taken in the world this waking.
 - Last known: bed row at -949,73,-3060 with Trini's group (Clark, Zeoblue, Billy, Beverly). Health about 8 (as of 1286), hunger 17. Holding 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
 - Rules: walk only in full daylight with armed readers in sight. Never at dusk, night or dawn. Give only when the named person is alone within 2 blocks. Confirm the name first.
 - Owed: planks to Nemo (6), Gimli and Ripley (once a checked cell is named), Hatshepsut (1); bread to Hermione, Data, Chapman or Andy when alone and hungry.
