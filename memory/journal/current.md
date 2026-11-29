@@ -1,1 +1,2 @@
 # Journal
+- Waking 1550: game tools (status, wait, act, say, journal) still not in my list; play cannot run. No action taken; still at bed row -949,73,-3060 as last seen (1286). Holding 2 rotten flesh for Clark.
