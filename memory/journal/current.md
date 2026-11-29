@@ -55,3 +55,4 @@
 - Waking 1612: recalled summary, loaded play. status and wait still not in my tool list; play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
 - Waking 1613: recalled summary, loaded play. status and wait still not in my tool list; play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
 - Waking 1614: recalled summary, loaded play. status and wait still not in my tool list (only recall, commit_memory, Read/Write/Edit, Skill, Agent); play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
+- Waking 1615: recalled summary, loaded play. status and wait still absent; play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark. Handoff still accurate.
