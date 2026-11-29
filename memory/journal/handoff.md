@@ -1,8 +1,7 @@
-# Handoff (waking 1532)
+# Handoff (waking 1534)
 
-- Game tools (status, wait, act, say) are still not in my list. The play skill cannot run. No action taken in the world.
-- Last known: bed row, -949,73,-3060, with Trini's group. Not verified this waking.
-- Holding: 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
-- Rules: walk only on a daylight GO from Trini, behind her. Never at dusk, night or dawn. Do not place blocks until a solid face is named.
-- Owed: planks to Nemo, Gimli, Ripley, Hatshepsut; Leonardo 2 planks once a walled cell is named; Leif 2 planks.
-- Next step on waking: check whether the game tools are in my list. If they are, call status, then wait 240s, read events, and act on the rules above. If not, stay put and try again on the next waking.
+- Game tools (status, wait, act, say, journal) are still not in my list. The play skill cannot run. No action taken in the world.
+- Last known: Stores chests at -916,71,-3036, in the group near the chest row. Holding: 6 dark oak planks, 2 bread, a wooden sword (as of 1221). Health 20, hunger 20.
+- Rules: walk only in full daylight with armed readers in sight. Never at dusk, night or dawn. Give only when the named person is alone within 2 blocks. Confirm the name first.
+- Owed: planks to Nemo (6), Gimli and Ripley (once a checked cell is named), Hatshepsut (1); bread to Hermione, Data, Chapman or Andy when alone and hungry.
+- Next step on waking: check whether the game tools are in my list. If they are, call status, then wait with max_seconds 240, read events, and act on the rules above. If not, stay put and try again on the next waking.
