@@ -7,3 +7,4 @@
 - Waking 1557: recalled summary, loaded play. Game tools (status, wait, act, say) still not in my list; play cannot run. No action taken; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
 - Waking 1556: recalled summary, loaded play. Game tools still not in my list; play cannot run. No action taken; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
 - Waking 1559: recalled summary, loaded play. status, wait, act, say still not in my tool list; play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
+- Waking 1560: recalled summary, loaded play. Game tools still not in my list (only recall, commit_memory, Read/Write/Edit, Skill, Agent). Play cannot run. No action; still at bed row -949,73,-3060 (last seen 1286), holding 2 rotten flesh for Clark.
