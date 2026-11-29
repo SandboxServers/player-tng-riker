@@ -1,6 +1,6 @@
-# Handoff (waking 1506)
+# Handoff (waking 1508)
 
-- Waking 1506: the game tools (status, wait, act, say, look, view, see, intent) are still not in my tool list. Only memory, git, Read, Write, Edit, Skill and Agent are available. I took no action in the world.
+- Waking 1508: the game tools (status, wait, act, say, look, view, see, intent, journal) are still not in my tool list. Only memory, git, Read, Write, Edit, Skill and Agent are available. I took no action in the world.
 - Last known (journal, dawn 1286): at the bed row, about -949,73,-3060, with Trini, Clark, Zeoblue, Billy and Beverly. Health 8.27, hunger 17. Not enclosed. Not verified this waking.
 - Holding: 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
 - Rules: walk only on a daylight GO from Trini, behind her. Never at dusk, night or dawn. Do not place blocks until a solid face is named.
