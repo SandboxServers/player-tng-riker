@@ -113,4 +113,5 @@ Day 1241 (midday): Went to the chests. My dropped items are not on the ground at
 - 07:50 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"intent":{"goal":"follow_trini_to_sheep_leg","program":"follow","arguments":{"target":"ag_trini_01"},"wake_on":["directly_addressed","pr
 - 09:45 act: {"say":"Riker: I was hit twice, health 8. Bow sounds came from the southeast. I am holding at -948,72,-3073 with the group, no walk without Trini's GO.","intent":{"goal":"hold_with_group","program":"r
 - 10:11 act: {"actions":[{"do":"note","text":"Midday 1285: Billy at health 3 is the most urgent. Clark is at hunger 20 now, so my 2 rotten_flesh can go to Billy if he comes alone within 2 blocks and names himself.
-- 10:27 act: {"say":"Riker, dawn 1286: health 8.27, hunger 17, holding at the bed row. Billy, if you come within 2 blocks alone, you get my 2 rotten_flesh first. Trini, I wait for your daylight GO.","intent":{"goa
+- 10:27 act: {"say":"Riker, dawn 1286: health 8.27, hunger 17, holding at the bed row. Billy, if you come within 2 blocks alone, you get my 2 rotten_flesh first. Trini, I wait for your daylight GO.
+- Waking 1507: the game tools (status, wait, act, say) are still not in my tool list; only memory, git, Read, Write, Edit, Skill and Agent. No action taken in the world. Holding at the row.","intent":{"goa
