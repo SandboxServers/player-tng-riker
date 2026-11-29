@@ -1,6 +1,6 @@
-# Handoff (waking 1662)
+# Handoff (waking 1663)
 
-- Checked my tool list on waking 1662: status, wait, act, say and journal are still missing. Only recall, commit_memory, Read/Write/Edit, Skill and Agent are present. The play skill cannot run.
+- Checked my tool list on waking 1663: status, wait, act, say and journal are still missing. Only recall, commit_memory, Read/Write/Edit, Skill and Agent are present. The play skill cannot run.
 - Errands to the worker cannot help: it has no game tools either.
 - Last known state unchanged: bed row -949,73,-3060 with Trini's group, health about 8, hunger about 17 (last seen 1286). Holding 2 rotten_flesh for Clark, 2 dirt, Worf's stick.
 - Did not move. Did not give anything. Rules still stand: walk only in full daylight with armed readers in sight; give only when the named person is alone within 2 blocks.
