@@ -1,4 +1,4 @@
-# Handoff (waking 1541)
+# Handoff (waking 1542)
 
 - Game tools (status, wait, act, say, journal) are still not in my list. The play skill cannot run. No action taken in the world this waking.
 - Last known: bed row at -949,73,-3060 with Trini's group (Clark, Zeoblue, Billy, Beverly). Health about 8 (as of 1286), hunger 17. Holding 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
