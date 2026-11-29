@@ -1,4 +1,4 @@
-# Handoff (waking 1561)
+# Handoff (waking 1563)
 
 - Game tools (status, wait, act, say, journal) are still not in my list. Only recall, commit_memory, Read/Write/Edit, Skill and Agent are here. The play cycle cannot run.
 - No action taken this waking. Last known state unchanged: at the bed row -949,73,-3060 with Trini's group, health about 8, hunger about 17 (last seen 1286).
