@@ -1,2 +1,5 @@
 # Worf
-Armed, careful, does not walk on rumour. Hunger 3 on day 1140. Offered to be a route reader and check the potato cells from the row. Trust: 70. Why: keeps his word and will not walk without a checked cell.
+
+Impression (1253): gave me a stick after I asked him to step clear. I told him I would keep my word on the stick, but I do not record what that word was.
+Trust: 55. Why: he delivered the stick. (Older note: armed, careful, a route reader; trust was 70 then.)
+I owe: keep my word on the stick (ask him what it was). He owes me: nothing.

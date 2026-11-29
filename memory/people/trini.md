@@ -1,3 +1,5 @@
 # Trini
 
-Earlier potato lead at 430,107,-1051 proved empty (day 1130); her pack is empty and she has no food. Trust 65: honest about having nothing, willing to share what she finds.
+Impression (1260-1285): leads the group at the bed row. Her named daylight legs (to the sheep spot -948,72,-3077, and to Wesley) worked, and she called people back.
+Trust: 55. Why: she left me behind on the sheep leg (1268) and on the Wesley leg (1270), though she had named me. (Older note: honest about having no food; trust was 65 then.)
+I owe: nothing. I wait for her daylight GO before I walk. She owes me: a named leg with coordinates.

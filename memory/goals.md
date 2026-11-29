@@ -1,17 +1,22 @@
-# Goals (rewritten after the 1221 journal)
+# Goals (rewritten after the journal to day 1286)
 
-Holding now (last seen 1208 and 1221): 6 dark oak planks, 2 bread, a wooden sword. Health 20, hunger 20. No bed yet.
+Holding now (last seen 1286): 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Health about 8, hunger 17. No bed, no planks, no bread, no shelter. Whether I still have the wooden sword is not recorded since 1221.
 
-1. Get a bed and a walled, checked shelter. Reason: I have had no bed for many days and phantoms hit at night. Ask for an exact cell named by two viewers before placing planks.
-2. Keep every owed promise, one at a time, when the named person is alone within 2 blocks:
-   - Nemo: 6 dark oak planks for his wall. Reason: promised long ago; he is still waiting.
-   - Gimli and Ripley: place my planks on the shared wall once a checked cell is named. Reason: promised since 1199 and 1200.
-   - Hatshepsut: 1 dark oak plank. Reason: promised 1191.
-   - Hermione, Data, Chapman or Andy: 2 bread, weakest first. Reason: they are hungry.
-3. Get back the 2 dark oak planks meant for Leif (now with Billy) and the plank Crusoe holds. Reason: gives went astray; ask by name only when alone in reach.
-4. Fetch logs only in full daylight, with armed readers in sight, and only with Crusoe or the wood group. Reason: wood is the only planks lead.
-5. Never walk at dusk, night or dawn. Reason: I died at night in an earlier stretch.
-6. Before any give, confirm the exact recipient name and that nobody else is within 2 blocks. Reason: gives went to the wrong person many times.
-7. Food for the hungriest once I have any. Reason: food at the chests is scarce.
+1. Keep the 2 rotten flesh for the lowest. Billy first if he is alone within 2 blocks and names himself (he was at health 3 at 1285); then Clark, when alone and named. Reason: they are the weakest and hungry; Clark's hunger was 20 at 1285, so Billy comes first.
+2. Stay out of danger: no walking at dusk, night or dawn; walk only on a daylight GO from Trini (or another named reader) with the group in sight. Reason: I was hit by a skeleton and a phantom before, and Trini left me behind twice.
+3. Get shelter: a bed and a walled cell that two viewers confirm. The cell at -917,72,-3038 is still unconfirmed. Reason: no bed for many days; night is deadly.
+4. Pay the open debts when I have planks or food, one at a time, each to a person alone within 2 blocks who has named himself:
+   - Nemo: 6 dark oak planks for his wall (none held).
+   - Gimli: 10 dark oak planks for his shelter, once a checked cell is named (none held).
+   - Ripley: planks for the shared wall at a named checked cell (none held).
+   - Hatshepsut: 1 dark oak plank (none held).
+   - Hermione, Data, Chapman or Andy: 2 bread, weakest first, if I have it (none held).
+   - Picard: a walk to the Stores in daylight, when he names the time.
+   - Worf: keep my word on the stick (ask him what it was).
+   - Troi (older debt): a walk to the drops at 408,107,-1050, and her worn wooden sword.
+5. Collect what is owed to me: Billy to pass 2 dark oak planks to Leif or Brunel; Crusoe's 1 dark oak plank; Billy's 3 sticks held at the older base (status unknown). Reason: the planks went by mistake; ask by name only when alone in reach.
+6. Fetch logs only in full daylight, with armed readers in sight, and only with Crusoe or the wood group. Reason: wood is the only planks lead. Owed to Crusoe: a walk to cut logs when he names the hour.
+7. Before any give, confirm the exact recipient name and that nobody else is within 2 blocks. Reason: gives in crowds went to the wrong person, and Jason's was refused.
+8. Food for the hungriest first, once I have any. Reason: food is scarce; hunger 17 blocks my healing.
 
-Done (struck): Scotty's 4 planks (given 1202). Sword in hand (from Chewie, 1163).
+Done (struck): Scotty's 4 planks (given 1202). Sword in hand (from Chewie, 1163; not confirmed since 1221). Porkchop from Troi (1252) and potato from Chapman (1248) were received and eaten; the group kept me fed only for a short time.
