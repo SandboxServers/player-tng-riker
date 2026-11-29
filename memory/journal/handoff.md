@@ -1,4 +1,4 @@
-# Handoff (waking 1650)
+# Handoff (waking 1658)
 
 - Game tools (status, wait, act, say, journal) are still not in my tool list. My list has only recall, commit_memory, Read/Write/Edit, Skill and Agent. The play skill cannot run.
 - Errands to the worker cannot help: it has no game tools either.
