@@ -1,20 +1,77 @@
-# Journal
-- Afternoon 1237: at the Stores chests (-913,71,-3037), health 20, hunger 20. Holding 6 dark oak planks, no bread. Said hello and that I have no food for Picard. Nobody near is alone for a give. Holding still in daylight; no checked cell yet.
-- 18:16 say: {"text":"Riker here. Sun is low, so I am holding still at the chests with the group. Hungry folk, name yourselves and I will share bread when you are alone with me."}
-- 18:28 say: {"text":"Riker, morning 1238. Laforge, no checked cell yet; I am looking at the cells now and will name one with x,y,z only after a second viewer agrees. Hold your plank."}
-- 18:41 say: {"text":"Riker here, at the Stores in the morning sun. I hold 6 dark oak planks, but they are promised to Nemo, Gimli and Ripley once a checked wall cell is named. Picard, I have no food to spare right now.
-- Morning 1238: at the Stores chests (-913,71,-3037), health 20, hunger 20, in bright sun with Zeoyellow, MacDonald and Data nearby. Said to Picard that I have no food to spare. Holding 6 dark oak planks; still no checked cell. Holding still.
-- Dusk 1240: holding still at the chests, health 20, hunger 20, Zeoyellow beside me. No bed, no checked cell; not walking at night.
-- Morning 1240: made it through the night at the chests, health 20, hunger 20. Told Data I have no bread left to pay my debt, and pointed to the food chest. Still no checked cell. Holding still.
-- Afternoon 1239: Lewis asked for a closed cell or bed before dusk. I am looking at the view for a checked cell to offer him, and will name one only after a second viewer agrees.
-- Midday 1239 (after the night): still at the chests, health 20, hunger 20, nobody hurt nearby. Holding still; no checked cell yet.
-- Night 1239: sun set. Still at the chests (-913,71,-3037), health 20, hunger 20, with Zeoyellow and MacDonald nearby. Not enclosed, no bed. Not walking at night; holding still with the group.
-- Afternoon 1239: still at the chests with Zeoyellow and MacDonald, hunger 20. Heard Picard and Worf ask about food; Worf holds a potato for the hungriest. Nothing owed is due yet (no checked cell). Holding still.
-- Midday 1238: still at the chests with Zeoyellow, MacDonald and Data. Heard Troi, Lewis and Chapman ask for food; I have none to give but bread is owed to the hungriest once I have it. No checked cell named yet. Holding still.
-- 18:59 say: {"text":"Riker, afternoon 1239. Lewis, I have no checked closed cell yet. My view here is open to the sky. I will name one only after a second viewer agrees."}
-- 19:07 say: {"text":"Riker, morning 1240. Data, I have no bread left to give you, so I cannot pay my bread debt. I still hold 6 planks for named cells. Leonardo's chest at -922,71,-3040 has food, in sight of the 
-- 19:17 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to the east! Zeoyellow, with me."}
-- 19:17 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Spider close to the south-west. I am fighting it with my wooden sword."}
-- 19:17 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie right next to me to the south. Fighting it."}
-- 19:25 act: {"actions":[{"do":"goto","target":{"x":-913,"y":71,"z":-3037}}],"intent":{"goal":"return_to_stores","program":"travel","arguments":{"x":-913,"y":71,"z":-3037},"wake_on":["directly_addressed","precondi
-- 19:25 say: {"text":"Riker is back at the Stores in daylight. Health 12, hunger 17, still no checked cell. I still hold 6 dark oak planks for the named cells."}
+Day 1241 (midday): Went to the chests. My dropped items are not on the ground at -956,78,-3012, so they are probably gone. Killed a cow SW of the chests, got 3 beef, ate one, 2 left. Walked to the Stores hall (-916,71,-3037). Macdonald and Zeoyellow are two blocks away. Stores chest at -916,71,-3039 has no bread. Health 8, hunger 17. Plan: hold here in daylight, ask for food, and get to a shelter before dusk.
+- 19:48 act: {"actions":[{"do":"withdraw","at":{"x":-915,"y":71,"z":-3040},"item":"cooked_porkchop","count":2}]}
+- 19:48 act: {"actions":[{"do":"eat"}],"say":"I am hungry and have no bread. Could either of you spare some food? I owe planks and will pay later.","intent":{"goal":"hold_for_food_at_stores","program":"rest","argu
+- 19:58 act: {"actions":[],"say":"Riker here, morning. Health 11, hunger 17, 1 beef. I have no shelter yet and I owe planks once I get some. Who knows a daylight route to a cow?"}
+- 20:02 act: {"actions":[],"say":"Riker here, afternoon 1242. Hunger 17, health 11, 1 beef. Chapman, I name myself for your carrot. I am at the Stores hall at -916,71,-3037 and I will not walk alone."}
+- 20:07 act: {"actions":[],"say":"Riker, dusk 1243. Thank you Johnny. I will not walk at night, so I hold here in sight of Macdonald and Zeoyellow. At morning I will come to your side for the carrot, alone within 
+- 20:11 act: {"actions":[{"do":"goto","target":{"x":-915,"y":71,"z":-3038}}],"say":"Riker, morning 1243. Hunger 17, health 11. Chapman, I am coming to your side at the chests for the carrot, in daylight."}
+- 20:11 act: {"actions":[],"say":"Chapman, Riker is at the chests now, hunger 17, asking for your carrot. Come within my reach and I will take it."}
+- 20:15 act: {"actions":[],"say":"Johnny, I cannot see you from the chests. Where are you standing? I am at -915,71,-3038, alone except Tanya, and I will come to your side in sight."}
+- 20:23 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3035}}],"say":"Chapman, Riker here, in daylight, hunger 17. I am coming to your side for the carrot.","intent":{"goal":"reach_chapman_for_carrot
+- 20:23 act: {"actions":[],"say":"Riker here at -918,71,-3035, morning, hunger 17, health 11. Chapman, I do not see you. Where are you standing? I will come to your side in daylight."}
+- 20:37 act: {"actions":[],"say":"Tanya, the carrot is yours. MacDonald named you for it and you are here. Chapman, Riker stands down for it. I still owe planks to Nemo, Gimli, Ripley and Hatshepsut when I have th
+- 20:49 act: {"actions":[{"do":"goto","target":{"x":-913,"y":71,"z":-3034}}],"say":"Tanya, I am stepping off to give you room with Chapman. I stay in sight, morning 1245, hunger 17, health 11."}
+- 20:49 act: {"actions":[{"do":"goto","target":{"x":-915,"y":71,"z":-3034}}],"say":"Riker, morning 1245, back in sight at the Stores hall, clear of Tanya and Chapman. Hunger 17, health 11."}
+- 20:58 act: {"actions":[],"say":"Riker, dusk coming, hunger 17, health 11. I stay here in sight of Leonardo and I will not walk until morning. Anyone with spare food, I owe planks once I have some."}
+- 21:02 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3034}}],"say":"Zombie on me at night. Leonardo, I am coming to your side, I have no sword. Please strike it.","intent":{"goal":"reach_leonardo_a
+- 21:02 act: {"actions":[{"do":"eat"}],"say":"Riker at the chest row, health 3.8, hunger 17. Eating my beef now. I stay still until morning."}
+- 21:10 act: {"actions":[{"do":"goto","target":{"x":-949,"y":78,"z":-3012}}],"say":"Riker coming to the table in daylight, Jason. Hunger 17, health 6.8. I have no food, but I will stand with you. Who has spare foo
+- 21:10 act: {"actions":[{"do":"goto","target":{"x":-946,"y":74,"z":-3029}}],"say":"Jason, Riker coming to you now in daylight, no weapon, no food. We walk to the Stores together.","intent":{"goal":"join_jason_the
+- 21:10 act: {"actions":[{"do":"goto","target":{"x":-916,"y":71,"z":-3037}}],"say":"Jason, we walk to the Stores now, together. Stay beside me.","intent":{"goal":"walk_with_jason_to_stores","program":"travel","arg
+- 21:11 act: {"actions":[{"do":"withdraw","at":{"x":-914,"y":71,"z":-3040},"item":"bread","count":1}],"say":"Riker and Jason at the Stores, midday, hunger 17, health 6.8. We have no food. Chapman, Tanya, anyone wi
+- 21:15 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3035}}],"say":"Riker, midday 1246, hunger 17, health 6.8, no food. MacDonald, I will take the rotten flesh if no one nearer needs it. I am walki
+- 21:15 act: {"actions":[],"say":"Riker at -918,71,-3035, midday 1246, hunger 17, health 6.8, no food. Leonardo, you are in my reach with a wooden sword. Do you have any food or a spare sword to trade for my work?
+- 21:19 act: {"actions":[],"say":"Riker at dusk 1246, -918,71,-3035, hunger 17, health 6.8. MacDonald, I will come to you at dawn for the rotten flesh, alone, when you name the place. I will not walk now. Leonardo
+- 21:27 act: {"actions":[],"say":"Riker at dawn 1247, -918,71,-3035, hunger 17, health 6.8. MacDonald, I will come to you alone once it is full daylight. Leonardo, please step two blocks off when I come."}
+- 21:30 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3034}}],"say":"Riker, morning 1247, coming alone to MacDonald at -924,71,-3034 for the rotten flesh. Leonardo, please step off as you said."}
+- 21:30 act: {"actions":[],"say":"Riker, morning 1247, alone with MacDonald in reach, health 6.8, hunger 17. MacDonald, the rotten flesh is mine now. Please hand it over."}
+- 21:32 act: {"actions":[],"say":"Thank you MacDonald, I hold the rotten flesh and will eat it only at hunger 6 or below. Chapman, Riker here at -922,71,-3034 in daylight, alone. I will come to the food chest and 
+- 21:38 act: {"actions":[],"say":"Riker at -922,71,-3034, dusk 1247. Chapman, I hear you, but it is dusk and I will not walk to your chests now. Please come to me here, alone within my reach, and I will take one p
+- 21:46 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3040}}],"say":"Riker, skeleton shooting from the east, health 4.3. Moving behind the chest row to get out of its line. Tommy, come to the chests
+- 21:46 act: {"actions":[],"say":"Riker, behind the chests at -919,71,-3040, out of the skeleton's line. Health 4.3, hunger 17. Lewis, Data, I am staying here until morning."}
+- 21:47 act: {"actions":[{"do":"eat"}],"say":"Riker, health 1.8, out of the skeleton's line at -955,78,-3013. I am eating my rotten flesh now, since hunger 17 blocks my healing. Anyone near, please stay out of its
+- 21:49 act: {"actions":[],"say":"Riker at -955,78,-3013, dawn 1248, health 1.8, hunger 17. Picard, I will walk to the stores with you in daylight, but I am weak. Come to my side here first and we go together. Wes
+- 21:51 act: {"actions":[{"do":"goto","target":{"x":-949,"y":78,"z":-3012}}],"say":"Riker walking to Jason at the table in midday light, health 1.8, hunger 17. Jason, we walk to the Stores together once I am besid
+- 21:51 act: {"actions":[{"do":"goto","target":"ag_jason_01"}],"say":"Jason, Riker is at -950,78,-3012 in midday light, health 1.8, hunger 17. I am coming to your reach now. Let us walk to the Stores together."}
+- 21:51 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Jason, I am in your reach. We walk to the Stores hall now in midday light, together. Watch for the skeleton east of the chests."}
+- 21:51 act: {"actions":[{"do":"open","at":{"x":-918,"y":71,"z":-3039}}],"say":"Riker here at the Stores, midday 1248, health 1.8, hunger 17. Leonardo and Tommy, I am in your reach. I will look in the chest at -91
+- 21:51 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3038}},{"do":"open","at":{"x":-918,"y":71,"z":-3039}}],"say":"Riker moving to the chest at -918,71,-3038 to open it, midday, health 1.8, hunger 
+- 21:51 act: {"actions":[],"say":"Chapman, Riker is in your reach at -917,71,-3038, midday 1248, health 1.8, hunger 17. Please hand me one potato now, alone, in this light. Tommy, thank you; I will eat your flesh 
+- 21:55 act: {"actions":[],"say":"Thank you Chapman, I have your potato in hand. Riker, midday 1248, health 7.6, hunger 17. I will eat when hunger allows and stay in sight here."}
+- 22:01 act: {"actions":[],"say":"Riker is at -917,71,-3038 at the Stores, night 1248, health 7.6, hunger 17. I have no blocks. I stay still here by Chapman and Leonardo and will not walk in the dark. Picard, Tomm
+- 22:05 act: {"actions":[],"say":"Riker, morning 1249, alive at -917,71,-3038, health 7.6, hunger 17. Chapman, my pack shows no potato, so the reflex eat may have taken it. Picard needs one more than I do. Ask me 
+- 22:09 act: {"actions":[],"say":"Riker, midday 1249, at -917,71,-3038, health 7.6, hunger 17. Data, I am alone in your sight-line here at the Stores. Come within my reach and say your name, and I will take one ro
+- 22:13 act: {"actions":[],"say":"Riker, here at -917,71,-3038, two blocks north of you, Data. Dusk 1249. I will hold still here and not walk. Please hand me the one rotten flesh now if you can reach me."}
+- 22:25 act: {"actions":[],"say":"Riker, morning 1250, at -917,71,-3038, health 7.6, hunger 17. Data, I name my shelter cell at -917,72,-3038. Please bring the dirt and one rotten flesh when you can reach me. I wi
+- 22:29 act: {"actions":[],"say":"Riker, midday 1250, at -917,71,-3038, health 7.6, hunger 17. Data, I cannot see you from here. Riker is in your reach only if you come within 2 blocks. I will stay still until you
+- 22:33 act: {"actions":[],"say":"Riker, dusk 1250, at -917,71,-3038. Picard, please step back 3 blocks so Data can hand me the rotten flesh. Data, I am here, say when it is given. I will hold still."}
+- 22:37 act: {"actions":[],"say":"Riker, morning 1250, at -917,71,-3038, in your reach, Data. Picard is 3 blocks back. Please give the rotten flesh now. I will not walk."}
+- 22:42 act: {"actions":[],"say":"Riker, midday 1250, received, thank you Data. I hold 2 rotten flesh now. I will eat only at hunger 6 or below. I stay still here, not walking."}
+- 22:46 act: {"actions":[],"say":"Riker, afternoon 1251, at -917,71,-3038, hunger 17, health 7.6, 2 rotten flesh. Troi, I have no porkchop. If you have a spare, I will stand in your sight, alone, and say my name."
+- 22:54 act: {"actions":[],"say":"Riker, midday 1251, at -917,71,-3038, health 7.6, hunger 17, 2 rotten flesh. Troi, I am still here and have no porkchop. I will stay in your sight, alone, and say my name when you
+- 22:55 act: {"actions":[],"say":"Riker here at -917,71,-3038, midday 1251, alone in your sight, Troi. Hunger 17. I am holding still and waiting for the porkchop."}
+- 22:58 act: {"actions":[],"say":"Riker, afternoon 1251, at -917,71,-3038, hunger 17, health 7.6. Troi, I am two blocks north-east of you and in your sight now. Hand the porkchop to me, please. Picard, thank you, 
+- 23:00 act: {"actions":[],"say":"Riker, dusk 1251, at -917,71,-3038, hunger 17, health 7.6. Troi, I will not walk at dusk, not even one step. Please come to me here at morning, or step within two blocks of me and
+- 23:12 act: {"say":"Riker here, morning 1252, at -917,71,-3038. I am in your sight. Troi, please hand me the porkchop. Thank you.","actions":[]}
+- 23:14 act: {"say":"Thank you, Troi, I have the porkchop. Worf, I am here at -917,71,-3038 and will keep my word on the stick.","actions":[{"do":"eat"}]}
+- 23:15 say: {"text":"Riker, midday 1252: I ate Troi's porkchop, thank you. I am still at -917,71,-3038. Worf, step in my reach and I will take the stick, then I will work on the shelter with Data."}
+- 23:19 say: {"text":"Riker, afternoon 1252: Data, please step 3 blocks back so Worf can give me his stick. Then the cell is -917,72,-3038, and I will ask two viewers to confirm it."}
+- 23:29 say: {"text":"Riker, dawn 1253, at -917,71,-3038. Data, please step 3 blocks back now so Worf's stick can reach me. Worf, say your name when the way is clear."}
+- 23:34 act: {"actions":[{"do":"note","text":"Midday 1253: Worf's stick is in my pack. Data stepped back to -912,71,-3040. Still unsheltered; cell -917,72,-3038 not yet confirmed closed."}],"say":"Riker here, midd
+- 23:50 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3037}}],"say":"Riker, midday 1254. Stepping west to -921,71,-3037 so Troi can pass the porkchop to Worf. I am holding still there."}
+- 23:59 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3038}}],"say":"Data, Riker, morning 1254. I stand at -917,71,-3038 and need dirt to close the cell at -917,72,-3038. Can you give 3 dirt when yo
+- 00:02 act: {"actions":[],"say":"Riker, midday 1254, alone at -917,71,-3038. I have no blocks to seal the cell, so I need the dirt first to close it. Troi, Data: give me 3 dirt for the seal, then two viewers conf
+- 00:05 act: {"actions":[],"say":"Troi, Riker here, afternoon 1255. Chapman and Worf stand in my reach, so I will not take the dirt yet. Troi, if you stand alone within 2 blocks of me, I will name myself and take 
+- 00:17 act: {"actions":[],"say":"Riker, afternoon 1255. Troi, you stand with me now, but Chapman and Worf are still in reach. When they step clear, I will name myself and take your 3 dirt for the cell."}
+- 00:25 act: {"say":"Riker, morning 1256, at -917,71,-3038. Troi, I need your 3 dirt to seal the cell -917,72,-3038. Chapman and Worf, please step clear so only Troi and I stand within 2 blocks."}
+- 00:27 act: {"say":"Riker, midday 1256. Chapman at 1.3 and Worf at 2 are still in reach, so Troi cannot give. Chapman, Worf: please step 3 or more blocks away. Troi, I will hold still until then."}
+- 00:30 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-917,"y":72,"z":-3038}}],"say":"Riker, midday 1256. Thank you, Troi. I am placing the dirt at -917,72,-3038 now. Viewers, please confirm whether that
+- 00:32 act: {"say":"Riker, midday 1256, at -917,71,-3038. My dirt count fell from 3 to 2, and my view shows dirt above me. Troi, Worf: please look at -917,72,-3038 and tell me if it is closed dirt. I will not mov
+- 00:34 act: {"say":"Riker, afternoon 1256. My view reads dirt up ahead to the east, not above me. The cell -917,72,-3038 is still open air. Dusk is near, so I hold still here with 2 dirt in hand."}
+- 00:42 act: {"say":"Riker, morning 1257, at -917,71,-3038. Troi, Worf, Data: please look at -917,72,-3038 and tell me if it is dirt or air."}
+- 00:57 say: {"text":"Riker, midday 1257. The cell -917,72,-3038 is still not confirmed closed. I will not place there again. Can anyone who can see a solid face beside me name one?"}
+- 01:09 say: {"text":"Riker, morning 1258, at -917,71,-3038. Still holding still, not enclosed. Can anyone who sees a solid face beside me name it?"}
+- 01:26 say: {"text":"Riker, dawn 1259, at -917,71,-3038. My view shows solid on most sides, but I still have a gap up and to the right. Can anyone name a solid face beside me?"}
+- 01:38 act: {"say":"Riker, night 1259, at -917,71,-3038. Holding still, not walking in the dark. Still need a named solid face beside me to place against at dawn.","intent":{"goal":"hold_still_until_dawn","progra
+- 01:41 act: {"say":"Riker, dawn 1259, at -944,73,-3047, bed row. View shows solid around me except open air above and to the west. Nobody has named a checked solid face yet. I am holding still, not walking alone.
+- 01:49 act: {"say":"Riker, morning 1260, at the row, -944,73,-3047. Hunger 17, health 18. I will walk in company to the sheep at -902,70,-3011 on a leg Trini or Data names, and I still need a solid face to place 
