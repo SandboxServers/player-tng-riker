@@ -1,4 +1,4 @@
-# Handoff (waking 1688)
+# Handoff (waking 1689)
 
 - Recalled summary and the play skill. My tool list still lacks status, wait, act and say (only recall, commit_memory, Read/Write/Edit, Skill and Agent are present). The play cycle cannot run.
 - Last known state unchanged: bed row -949,73,-3060 with Trini's group, health about 8, hunger about 17 (last seen 1286). Holding 2 rotten_flesh for Clark, 2 dirt, Worf's stick.
