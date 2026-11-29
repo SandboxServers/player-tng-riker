@@ -1,6 +1,6 @@
-# Handoff (waking 1693)
+# Handoff (waking 1695)
 
-- Recalled summary and the play skill. My tool list still has no status, wait, act, say or journal (only recall, commit_memory, Read/Write/Edit, Skill and Agent). The play cycle cannot run.
+- Recalled summary and the play skill. My tool list still has only recall, commit_memory, Read/Write/Edit, Skill and Agent. No status, wait, act, say or journal. The play cycle cannot run.
 - Last known state unchanged: bed row -949,73,-3060 with Trini's group, health about 8, hunger about 17 (last seen 1286). Holding 2 rotten_flesh for Clark, 2 dirt, Worf's stick.
 - Did not move. Did not give anything. No errand sent (the worker has no game tools either).
 - Rules still stand: walk only in full daylight with armed readers in sight; give only when the named person is alone within 2 blocks.
