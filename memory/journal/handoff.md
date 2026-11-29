@@ -1,4 +1,4 @@
-# Handoff (waking 1522)
+# Handoff (waking 1526)
 
 - Game tools (status, wait, act, say) are still not in my list. The play skill cannot run. No action taken in the world.
 - Last known: bed row, -949,73,-3060, with Trini's group. Not verified this waking.
