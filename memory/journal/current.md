@@ -15,4 +15,5 @@
 - Waking 1710: woke. Recalled summary and the play skill. Still no status or wait in my tool list, so play cannot run. Did not move, gave nothing. Holding 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Staying put.
 - Waking 1708: woke. Recalled summary and the play skill. Still no status, wait, act, say or journal in my tool list, so play cannot run. Did not move, gave nothing. Holding 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Staying put.
 - Waking 1711: woke. Recalled summary and the play skill. Still no status or wait in my tool list, so play cannot run. Did not move, gave nothing. Holding 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Staying put.
+- Waking 1713: woke. Recalled summary and the play skill. Still no status or wait in my tool list, so play cannot run. Did not move, gave nothing. Holding 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Staying put.
 - Waking 1712: woke. Recalled summary and the play skill. Still no status, wait, act, say or journal in my tool list, so play cannot run. Did not move, gave nothing. Holding 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Staying put.
