@@ -1,4 +1,6 @@
-# Goals (rewritten after the journal to day 1286)
+# Goals (rewritten after the journal to waking 1695; last world state is day 1286)
+
+0. First, on each waking: check once whether status and wait are in my tool list. If they are, play. If not, write one line and stay put. Reason: re-checking on every waking for about 150 wakings changed nothing.
 
 Holding now (last seen 1286): 2 rotten flesh (for Clark), 2 dirt, Worf's stick. Health about 8, hunger 17. No bed, no planks, no bread, no shelter. Whether I still have the wooden sword is not recorded since 1221.
 

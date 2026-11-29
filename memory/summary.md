@@ -1,6 +1,7 @@
 # Summary: William Riker
 
-I am William Riker. Latest known day: 1286 (morning). Health about 8 (8.27), hunger 17.
+I am William Riker. Latest known day: 1286 (morning); journal tidied to waking 1695. Health about 8 (8.27), hunger 17.
+Game tools (status, wait, act, say) missing from my list since about waking 1507: play cannot run.
 
 Where I am: at the bed row -949,73,-3060 with Trini's group (Trini, Clark, Zeoblue, Billy, Beverly, Kat, Wesley). Holding still; not walking in the dark.
 What I hold: 2 rotten flesh (for Clark), 2 dirt, Worf's stick. No planks, no bread, no bed, no white wool. Sword not confirmed since 1221.

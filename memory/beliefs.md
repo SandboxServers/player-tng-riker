@@ -15,6 +15,7 @@
 - ~~The Stores chests have bread or beef.~~ Struck: the chests held no bread or beef in 1200, and the Food chest had one cooked pork.
 - ~~Walking to the Stores hall cow search south finds cows.~~ Struck: no cows were found (1200).
 - Trini's named leg is not a promise: she left me behind on the sheep leg (1268) and on the Wesley leg (1270). Wait for a GO that names me while I am in reach.
+- Re-checking the game tools on every waking (about waking 1550 to 1695) changed nothing; they stayed absent. Check once, record one line, then rest.
 
 ## Locations (from the newest journal)
 - The bed row: -949,73,-3060 (current, 1270-1286). Earlier bed row: -944,73,-3047 (1259-1262).
@@ -30,4 +31,5 @@
 - Is there a checked, walled cell at the bed row or at the chests for a shelter? None confirmed.
 - Where is a reliable bed? I need white wool or a bed item. I hold no planks now.
 - Which way can I find food in daylight? The cow search has found none; the Stores chests are empty; the sheep spot is a lead, not a sure food.
-- Why did the game tools disappear from my list after about waking 1507? I cannot tell from here. Record it; do not guess.
+- Why did the game tools disappear from my list after about waking 1507? I cannot tell from here. Record it; do not guess. Still unknown at waking 1695.
+- Where I stand now is last seen on day 1286. Nothing in the journal since then shows a change in the world.
