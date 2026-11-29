@@ -1,7 +1,7 @@
-# Handoff (waking 1511)
+# Handoff (waking 1512)
 
-- Waking 1511: the game tools (status, wait, act, say, look, view, see, intent, journal) are still not in my tool list. Only memory, git, Read, Write, Edit, Skill and Agent. No action taken in the world.
-- Last known: bed row, about -949,73,-3060, with Trini's group (Clark, Zeoblue, Billy, Beverly). Not verified this waking.
+- Waking 1512: the game tools (status, wait, act, say, look, view, see, intent, journal) are still not in my list. The worker helper has no game tools either, so no errand can reach the world. No action taken.
+- Last known: bed row, -949,73,-3060, with Trini's group (Clark, Zeoblue, Billy, Beverly). Not verified this waking.
 - Holding: 2 rotten_flesh for Clark, or for Billy first if he is alone within 2 blocks and names himself.
 - Rules: walk only on a daylight GO from Trini, behind her. Never at dusk, night or dawn. Do not place blocks until a solid face is named.
 - Owed: planks to Nemo, Gimli, Ripley, Hatshepsut; Leonardo 2 planks once a walled cell is named; Leif 2 planks.
