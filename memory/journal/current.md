@@ -42,3 +42,16 @@
 - 16:50 act: {"actions":[{"do":"goto","target":{"x":-937,"y":73,"z":-3050}}],"say":"Riker walking to Trini's group at -937,73,-3050 in daylight, as named. Holding at each check.","intent":{"goal":"join_group_at_st
 - 16:50 act: {"actions":[],"say":"Riker is with the group at -937,73,-3050 now. Clark, if you want the rotten flesh, come within two blocks of me alone and say your name."}
 - 17:10 say: {"text":"Riker holding at -937,73,-3051, no named leg, so I stay put. Zeoblue, give Billy the potatoes from where you stand; I am not taking any food."}
+- 17:38 act: {"actions":[{"do":"give","to":"ag_billy_01","item":"rotten_flesh","count":1}],"say":"Billy, I am giving you my rotten flesh. Health 3, you come first. I am holding still here, no walking yet."}
+- 17:45 act: {"actions":[{"do":"goto","target":{"x":-933,"y":73,"z":-3053}}],"say":"Stepping back so Rocky can hand Billy the potato. Billy, you have the floor."}
+- 19:15 act: {"actions":[{"do":"goto","target":{"x":-925,"y":71,"z":-3041}}],"say":"Riker hit by an arrow, health 5.8, moving east to Trini's group at the chests, away from the skeleton to the southwest.","intent"
+- 19:16 act: {"actions":[{"do":"goto","target":{"x":-966,"y":78,"z":-3016}}],"say":"Riker shot again, health falling. Moving west, away from the skeletons to the northeast."}
+- 19:16 act: {"actions":[{"do":"goto","target":{"x":-972,"y":77,"z":-3018}}]}
+- 19:18 act: {"actions":[],"say":"Riker, alone at -972,78,-3018, health 20, empty of food. Holding still until Trini names a daylight leg. Picard, I am not hurt now."}
+- 19:21 act: {"actions":[{"do":"goto","target":{"x":-955,"y":78,"z":-3013}}],"say":"Riker walking to Zack's group in daylight, midday, health 20."}
+- 19:38 act: {"actions":[],"say":"Holding here with you all until full daylight. No walking at dawn."}
+- 19:46 act: {"actions":[],"say":"Holding here until Trini names a leg. I have no food. Lewis, I am glad you are going with company."}
+- 20:18 act: {"actions":[{"do":"goto","target":{"x":-952,"y":73,"z":-3057}}],"say":"Something keeps hitting me from the front. I'm going to the group by the beds."}
+- 23:40 act: {"say":"Riker, bed row, day 1325. Hunger 17, pack empty of food, health 9.8. Laforge, I am lowest here, I will stand alone when I can; keep the potato for me if no one lower is near."}
+- 23:44 act: {"say":"Riker, at -953,73,-3057, alone within 2 blocks right now except Tanya. Dusk, so I will not walk. Tanya, if you give your rotten flesh now, I take it. Laforge, come to me if you can; I am holdi
+- 23:50 act: {"actions":[{"do":"eat"}],"say":"Thank you, Tanya. I have your rotten flesh and I am eating it now. I stay here at the bed row."}
